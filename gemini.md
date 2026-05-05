@@ -29,3 +29,8 @@
 - **Frontend:** A Web UI Chat interface.
 - **Backend:** Middleware that stores the prompt template, receives user input, constructs the full prompt, and communicates with the local Ollama API.
 - **External API:** Ollama Local API running on `http://localhost:11434`.
+
+## Maintenance Log
+- **2026-05-05:** Project generated and aligned with B.L.A.S.T protocol.
+- **2026-05-05:** 3-Layer Architecture enforced. `tools/` handle deterministic logic.
+- **2026-05-05:** Phase 5 (Trigger) executed. Dockerized the backend for cloud transfer, created `start.bat` for automation, and finalized this log for long-term stability.

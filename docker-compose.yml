@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  ai-test-generator:
+    build: .
+    ports:
+      - "8000:8000"
+    # To connect to a local Ollama instance running on the host machine
+    environment:
+      - OLLAMA_HOST=http://host.docker.internal:11434
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
