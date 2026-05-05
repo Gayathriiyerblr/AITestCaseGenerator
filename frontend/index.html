@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LLM QA Architect</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>QA AutoGen 🚀</h1>
+            <p>Powered by Ollama & llama3.2</p>
+        </header>
+        
+        <main class="chat-interface">
+            <div id="chat-window" class="chat-window">
+                <div class="message system-msg">
+                    Welcome! Describe a feature or requirement to generate test cases.
+                </div>
+            </div>
+            
+            <div class="input-area">
+                <textarea id="user-input" placeholder="E.g., A login page with email, password, and a 'remember me' checkbox..." rows="3"></textarea>
+                <button id="generate-btn">Generate</button>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
