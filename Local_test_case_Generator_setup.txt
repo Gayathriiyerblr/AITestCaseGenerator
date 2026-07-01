@@ -146,6 +146,14 @@ we see the architecture folder now
 1. Cloud Transfer: Move finalized logic from local testing to the production cloud environment. 2. Automation: Set up execution triggers (Cron jobs, Webhooks, or Listeners). 3. Documentation: Finalize the Maintenance Log in gemini.md for long-term stability.
 
 24. Give the prompt
+create a readme file with the diagram
+
+25. Now give the promot - launch the front end application
+
+26. Give the input as 
+Create a Testcases for the login page with the https://opensource-demo.orangehrmlive.com/web/index.php/auth/login where we have the Username, password, Login button, and forget your password link. Whenever an invalid error comes in, you will get "invalid credentials". But if the positive test case, you will be navigated to dashboard.
+
+
 
 
 
